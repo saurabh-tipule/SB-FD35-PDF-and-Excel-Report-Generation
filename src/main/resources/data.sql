@@ -1,0 +1,15 @@
+insert into employee(emp_id,emp_dept,emp_name,emp_sal) values (11,'IT','John Doe',38000);
+insert into employee(emp_id,emp_dept,emp_name,emp_sal) values (12,'IT','John Doe',38000);
+insert into employee(emp_id,emp_dept,emp_name,emp_sal) values (13,'IT','John Doe',38000);
+insert into employee(emp_id,emp_dept,emp_name,emp_sal) values (14,'IT','John Doe',38000);
+insert into employee(emp_id,emp_dept,emp_name,emp_sal) values (15,'IT','John Doe',38000);
+insert into employee(emp_id,emp_dept,emp_name,emp_sal) values (16,'IT','John Doe',38000);
+insert into employee(emp_id,emp_dept,emp_name,emp_sal) values (17,'IT','John Doe',38000);
+insert into employee(emp_id,emp_dept,emp_name,emp_sal) values (18,'IT','John Doe',38000);
+insert into employee(emp_id,emp_dept,emp_name,emp_sal) values (19,'IT','John Doe',38000);
+insert into employee(emp_id,emp_dept,emp_name,emp_sal) values (20,'IT','John Doe',38000);
+insert into employee(emp_id,emp_dept,emp_name,emp_sal) values (21,'IT','John Doe',38000);
+insert into employee(emp_id,emp_dept,emp_name,emp_sal) values (22,'IT','John Doe',38000);
+insert into employee(emp_id,emp_dept,emp_name,emp_sal) values (23,'IT','John Doe',38000);
+insert into employee(emp_id,emp_dept,emp_name,emp_sal) values (24,'IT','John Doe',38000);
+insert into employee(emp_id,emp_dept,emp_name,emp_sal) values (25,'IT','John Doe',38000);
